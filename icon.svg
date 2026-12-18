@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#2a1929"/>
+      <stop offset="55%" stop-color="#140e1c"/>
+      <stop offset="100%" stop-color="#09070e"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#ff7a18" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#ff3d00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ff3d00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flameOuter" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#ff3b00"/>
+      <stop offset="50%" stop-color="#ff8c00"/>
+      <stop offset="100%" stop-color="#ffe066"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#ffae00"/>
+      <stop offset="65%" stop-color="#fff099"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="charcoal" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#4e4652"/>
+      <stop offset="45%" stop-color="#26202a"/>
+      <stop offset="85%" stop-color="#120e16"/>
+      <stop offset="100%" stop-color="#3a1912"/>
+    </radialGradient>
+    <linearGradient id="rockTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b3145"/>
+      <stop offset="100%" stop-color="#1f1928"/>
+    </linearGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a3c" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#5c3858" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded obsidian badge -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)" stroke="url(#borderRim)" stroke-width="10"/>
+
+  <!-- Subtle crystal shards in background -->
+  <polygon points="78,350 105,265 138,340" fill="#22d3ee" opacity="0.22"/>
+  <polygon points="392,340 422,250 448,345" fill="#38bdf8" opacity="0.2"/>
+
+  <!-- Warm magma aura -->
+  <circle cx="256" cy="268" r="205" fill="url(#aura)"/>
+
+  <!-- 3D Isometric basalt pedestal -->
+  <polygon points="106,386 256,336 406,386 256,438" fill="url(#rockTop)" stroke="#ff7a18" stroke-opacity="0.35" stroke-width="3"/>
+  <polygon points="106,386 256,438 256,472 106,420" fill="#171220"/>
+  <polygon points="406,386 256,438 256,472 406,420" fill="#100c17"/>
+  <!-- Magma crack on pedestal -->
+  <path d="M168 388 L215 376 L248 396 L295 384 L338 396" fill="none" stroke="#ff6b1a" stroke-width="4" stroke-linecap="round" opacity="0.75" filter="url(#glow)"/>
+
+  <!-- Flame crown -->
+  <g filter="url(#glow)">
+    <path d="M256 64 C290 124, 344 152, 336 226 C330 278, 294 304, 256 304 C218 304, 182 278, 176 226 C168 152, 222 124, 256 64 Z" fill="url(#flameOuter)"/>
+    <path d="M205 130 C215 160, 198 188, 214 222 C180 202, 176 160, 205 130 Z" fill="#ff9e2c" opacity="0.9"/>
+    <path d="M312 126 C338 156, 332 204, 298 224 C314 190, 298 160, 312 126 Z" fill="#ff7a18" opacity="0.9"/>
+    <path d="M256 120 C278 162, 304 184, 298 232 C294 262, 276 278, 256 278 C236 278, 218 262, 214 232 C208 184, 234 162, 256 120 Z" fill="url(#flameInner)"/>
+  </g>
+
+  <!-- Little legs -->
+  <ellipse cx="218" cy="366" rx="22" ry="13" fill="#1b1521" stroke="#ff6b1a" stroke-opacity="0.3" stroke-width="2"/>
+  <ellipse cx="294" cy="366" rx="22" ry="13" fill="#1b1521" stroke="#ff6b1a" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- Cute 3D Charcoal Body -->
+  <ellipse cx="256" cy="292" rx="92" ry="82" fill="url(#charcoal)" stroke="#ff7a18" stroke-opacity="0.55" stroke-width="4"/>
+  <!-- Glowing ember cracks on body -->
+  <path d="M180 315 Q205 326 220 348" fill="none" stroke="#ff6a1a" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M332 315 Q306 330 294 348" fill="none" stroke="#ff6a1a" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Specular highlight -->
+  <ellipse cx="220" cy="252" rx="26" ry="14" transform="rotate(-20 220 252)" fill="#ffffff" opacity="0.14"/>
+
+  <!-- Expressive glowing eyes -->
+  <g filter="url(#glow)">
+    <ellipse cx="224" cy="292" rx="18" ry="22" fill="#ffe680"/>
+    <ellipse cx="288" cy="292" rx="18" ry="22" fill="#ffe680"/>
+    <ellipse cx="224" cy="290" rx="10" ry="13" fill="#ffffff"/>
+    <ellipse cx="288" cy="290" rx="10" ry="13" fill="#ffffff"/>
+  </g>
+
+  <!-- Floating sparks -->
+  <circle cx="142" cy="146" r="8" fill="#ffb84d" filter="url(#glow)"/>
+  <circle cx="372" cy="134" r="6" fill="#ffe066" filter="url(#glow)"/>
+  <circle cx="390" cy="212" r="5" fill="#ff7a18" opacity="0.9"/>
+  <circle cx="128" cy="228" r="5" fill="#ff9e2c" opacity="0.85"/>
+</svg>
